@@ -4,3 +4,5 @@ Welcome to the meet_FE wiki!
 
 [권한 승인](https://github.com/jomulagy/meet_FE/wiki/%EA%B6%8C%ED%95%9C-%EC%8A%B9%EC%9D%B8)
 
+[모임](https://github.com/jomulagy/meet_FE/wiki/%EB%AA%A8%EC%9E%84)
+
