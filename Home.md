@@ -8,3 +8,5 @@ Welcome to the meet_FE wiki!
 
 [알림전송](https://github.com/jomulagy/meet_FE/wiki/%EC%95%8C%EB%A6%BC-%EC%A0%84%EC%86%A1)
 
+[에러로그 메일 전송](https://github.com/jomulagy/meet_FE/wiki/%EC%97%90%EB%9F%AC%EB%A1%9C%EA%B7%B8-%EB%A9%94%EC%9D%BC-%EC%A0%84%EC%86%A1-%EA%B8%B0%EB%8A%A5)
+
