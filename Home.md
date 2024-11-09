@@ -6,3 +6,5 @@ Welcome to the meet_FE wiki!
 
 [모임](https://github.com/jomulagy/meet_FE/wiki/%EB%AA%A8%EC%9E%84)
 
+[알림전송](https://github.com/jomulagy/meet_FE/wiki/%EC%95%8C%EB%A6%BC-%EC%A0%84%EC%86%A1)
+
